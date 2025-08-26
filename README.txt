@@ -1,0 +1,1 @@
+This project aims to find the peaks in an arbitrary array of values (in a CSV). 
